@@ -1,0 +1,36 @@
+body {
+    font-family: Arial;
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+#drop-area {
+    border: 2px dashed #4CAF50;
+    padding: 40px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 20px auto;
+    width: 400px;
+    transition: 0.3s;
+}
+
+#drop-area.highlight {
+    background-color: #1e1e2f;
+    border-color: yellow;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    background: green;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#file-list {
+    margin-top: 20px;
+}
